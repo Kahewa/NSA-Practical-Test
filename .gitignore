@@ -1,0 +1,10 @@
+# Real credentials - never commit these
+config/config.php
+config/*.pem
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
